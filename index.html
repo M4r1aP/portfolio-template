@@ -1,682 +1,322 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-    <meta name="color-scheme" content="light dark" />
-    <title data-i18n="meta.title.home">Your Name — Your Job Title</title>
-    <meta name="description" content="Your Name is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here." />
-    <meta name="author" content="Your Name" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Maria Pereira — Computer Science Student</title>
+    <meta name="description" content="Maria Pereira is a second-year MSci Computer Science student at City St George's, University of London. Explore her projects, skills, certificates and CV." />
+    <meta name="author" content="Maria Pereira" />
+    <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#003459" />
-    <link rel="canonical" href="https://example.com/" />
-    <link rel="author" href="https://example.com/" />
-    <link rel="me" href="https://github.com/your-username" />
-    <link rel="me" href="https://www.linkedin.com/in/your-username" />
-    <link rel="me" href="https://mastodon.social/@your_username" />
-    <link rel="me" href="https://x.com/yourusername" />
-    <link rel="me" href="https://www.youtube.com/@yourusername" />
-    <link rel="alternate" hreflang="en" href="https://example.com/" />
-    <link rel="alternate" hreflang="en-GB" href="https://example.com/" />
-    <link rel="alternate" hreflang="fr" href="https://example.com/" />
-    <link rel="alternate" hreflang="it" href="https://example.com/" />
-    <link rel="alternate" hreflang="ja" href="https://example.com/" />
-    <link rel="alternate" hreflang="zh" href="https://example.com/" />
-    <link rel="alternate" hreflang="x-default" href="https://example.com/" />
-    <link rel="alternate" type="text/plain" href="https://example.com/llms.txt" title="LLM instructions" />
+    <link rel="canonical" href="https://m4r1ap.github.io/portfolio-template/" />
+    <link rel="me" href="https://github.com/M4r1aP" />
+    <link rel="me" href="https://www.linkedin.com/in/maria-pereira-b46528319/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Maria Pereira" />
+    <meta property="og:title" content="Maria Pereira — Computer Science Student" />
+    <meta property="og:description" content="Second-year Computer Science student. I build, explore and create." />
+    <meta property="og:url" content="https://m4r1ap.github.io/portfolio-template/" />
+    <meta property="og:image" content="https://m4r1ap.github.io/portfolio-template/assets/images/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maria Pereira — Computer Science Student" />
+    <meta name="twitter:description" content="Second-year Computer Science student. I build, explore and create." />
     <link rel="manifest" href="site.webmanifest" />
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
-    <meta property="og:type" content="profile" />
-    <meta property="og:site_name" content="Your Name" />
-    <meta property="og:title" content="Your Name — Your Job Title" />
-    <meta property="og:description" content="Your Job Title at Your Company. Short tagline about your work." />
-    <meta property="og:url" content="https://example.com/" />
-    <meta property="og:image" content="https://example.com/assets/images/og-image.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Your Name" />
-    <meta property="og:locale" content="en_GB" />
-    <meta property="profile:first_name" content="Your" />
-    <meta property="profile:last_name" content="Name" />
-    <meta property="profile:username" content="your-username" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@yourusername" />
-    <meta name="twitter:creator" content="@yourusername" />
-    <meta name="twitter:title" content="Your Name — Your Job Title" />
-    <meta name="twitter:description" content="Your Job Title at Your Company. Short tagline about your work." />
-    <meta name="twitter:image" content="https://example.com/assets/images/og-image.jpg" />
-    <script type="application/ld+json" id="person-jsonld">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "ProfilePage",
-          "@id": "https://example.com/#profile",
-          "url": "https://example.com/",
-          "name": "Your Name",
-          "isPartOf": { "@id": "https://example.com/#website" },
-          "about": { "@id": "https://example.com/#person" },
-          "mainEntity": {
-            "@type": "Person",
-            "@id": "https://example.com/#person",
-            "name": "Your Name",
-            "givenName": "Your",
-            "familyName": "Name",
-            "alternateName": ["your-username"],
-            "url": "https://example.com/",
-            "image": {
-              "@type": "ImageObject",
-              "url": "https://example.com/assets/images/profile.png",
-              "contentUrl": "https://example.com/assets/images/profile.png",
-              "caption": "Your Name"
-            },
-            "description": "Your Name is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
-            "jobTitle": "Your Job Title",
-            "email": "mailto:hello@example.com",
-            "sameAs": [
-              "https://github.com/your-username",
-              "https://www.linkedin.com/in/your-username",
-              "https://www.youtube.com/@yourusername",
-              "https://x.com/yourusername",
-              "https://mastodon.social/@your_username"
-            ],
-            "worksFor": { "@type": "Organization", "name": "Your Company", "url": "https://example.com" },
-            "alumniOf": [
-              { "@type": "CollegeOrUniversity", "name": "Your University", "url": "https://example.com" }
-            ],
-            "knowsAbout": ["topic one", "topic two", "topic three"],
-            "knowsLanguage": [
-              { "@type": "Language", "name": "English", "alternateName": "en" }
-            ]
-          },
-          "inLanguage": ["en-GB", "fr", "it", "ja", "zh"]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://example.com/#website",
-          "url": "https://example.com/",
-          "name": "Your Name",
-          "alternateName": ["example.com"],
-          "publisher": { "@id": "https://example.com/#person" },
-          "inLanguage": ["en-GB", "fr", "it", "ja", "zh"]
-        }
-      ]
-    }
-    </script>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&display=swap" />
+    <link rel="stylesheet" href="assets/css/home-redesign.css?v=2" />
+    <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important}</style></noscript>
     <script>
+      /* Set the theme before first paint to avoid a flash. Dark navy is the
+         primary theme; the toggle switches to the light variant. */
       (function () {
-        /* The CV moved out of the tab system and into /cv/ as a standalone
-           document. Bounce the old ?tab=cv… links before anything paints. */
+        var theme = "dark";
         try {
-          var tab = new URLSearchParams(window.location.search).get("tab") || "";
-          if (tab === "cv" || /^cv-(awards|skills|languages|references)$/.test(tab)) {
-            var segments = window.location.pathname.split("/").filter(Boolean);
-            var root = /\.github\.io$/i.test(window.location.hostname) && segments.length > 0
-              ? "/" + segments[0] + "/"
-              : "/";
-            window.location.replace(root + "cv/" + (tab === "cv" ? "" : tab.slice(3) + "/"));
-            return;
-          }
-        } catch (_) {
-          // No URLSearchParams: fall through and render the site as normal.
-        }
-        try {
-          var supported = /^(en|fr|it|ja|zh)$/;
-          var lang = "";
-          try { lang = String(localStorage.getItem("portfolio-language") || "").toLowerCase(); } catch (_) {}
-          if (!supported.test(lang)) {
-            lang = "";
-            var list = [];
-            try {
-              if (navigator.languages) list = list.concat(Array.prototype.slice.call(navigator.languages));
-              if (navigator.language) list.push(navigator.language);
-            } catch (_) {}
-            for (var li = 0; li < list.length && !lang; li += 1) {
-              var raw = String(list[li] || "").toLowerCase().replace(/_/g, "-");
-              var base = raw.split("-")[0];
-              if (supported.test(raw)) lang = raw;
-              else if (supported.test(base)) lang = base;
-            }
-          }
-          if (supported.test(lang)) document.documentElement.lang = lang;
+          var stored = localStorage.getItem("mp-theme");
+          if (stored === "light" || stored === "dark") theme = stored;
         } catch (_) {}
-        try {
-          var key = "portfolio-theme";
-          var stored = localStorage.getItem(key);
-          var useStored = stored === "dark" || stored === "light";
-          var theme = useStored
-            ? stored
-            : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-          document.documentElement.setAttribute("data-theme", theme);
-          document.documentElement.style.colorScheme = theme;
-        } catch (_) {
-          // Use CSS defaults when storage is unavailable.
-        }
-        try {
-          // Default off; only enable when the user explicitly chose on.
-          if (localStorage.getItem("portfolio-perf-mode") === "on") {
-            document.documentElement.setAttribute("data-perf-mode", "on");
-          }
-        } catch (_) {}
-        try {
-          // Default off. Set before first paint so the native cursor is
-          // restored straight away (styles.css hides it otherwise).
-          if (localStorage.getItem("portfolio-marie-kondo") === "on") {
-            document.documentElement.setAttribute("data-marie-kondo", "on");
-          }
-        } catch (_) {}
-        try {
-          // Default on; only skip when the user explicitly chose off.
-          if (localStorage.getItem("portfolio-video-bg") !== "off") {
-            document.documentElement.setAttribute("data-video-bg", "on");
-          }
-        } catch (_) {
-          document.documentElement.setAttribute("data-video-bg", "on");
-        }
-        try {
-          // Default off; only an explicit "on" enables the bubbles.
-          if (localStorage.getItem("portfolio-animations") === "on") {
-            document.documentElement.setAttribute("data-animations", "on");
-          }
-        } catch (_) {}
+        document.documentElement.setAttribute("data-theme", theme);
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!--
-      Loaded without blocking the first paint: fetched at high priority as a
-      preload, then flipped from media="print" (which does not block rendering)
-      to media="all" once it arrives. The face already carries display=swap, so
-      text has always painted in the fallback first — this just stops the
-      stylesheet request from holding up that first paint too.
-    -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" media="print" onload="this.media='all'; this.onload=null">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"></noscript>
-    <link rel="stylesheet" href="assets/css/motion.css?v=20260912" />
-    <link rel="preload" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" as="style"
-          onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"></noscript>
-    <link rel="stylesheet" href="assets/css/highlight-theme.css?v=20260506" />
-    <link rel="stylesheet" href="assets/css/glass.css?v=20260507" />
-    <link rel="stylesheet" href="assets/css/styles.css?v=20260915" />
-    <link rel="stylesheet" href="assets/css/immersive.css?v=20261201" />
-    <link rel="stylesheet" href="assets/css/blockquotes.css?v=20260508" />
-    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
   </head>
   <body>
-    <noscript>
-      <p>Your Name is a Your Job Title at Your Company. Official website: https://example.com</p>
-    </noscript>
-    <!--
-      Nudge toward Marie Kondo mode for anyone on hardware the bubbles/video
-      background are too heavy for. Hidden until script.js decides it should
-      show (never when Marie Kondo is already on, or once dismissed).
-      Top bar on desktop, bottom drawer on small viewports.
-    -->
-    <div id="lag-banner" class="lag-banner" role="region" aria-label="Performance tip" hidden>
-      <button type="button" class="lag-banner-cta" id="lag-banner-cta" data-i18n="banner.lag">
-        is this site lagging for you? enable marie kondo mode by clicking here
-      </button>
-      <button
-        type="button"
-        class="lag-banner-close"
-        id="lag-banner-close"
-        aria-label="Dismiss this message"
-        data-i18n-aria="banner.lagDismiss"
-      >
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-      </button>
-    </div>
-    <main class="page-shell">
-      <canvas id="bubbles" class="bubbles-canvas" aria-hidden="true"></canvas>
-      <div class="app-frame">
-        <aside class="sidebar">
-          <button class="nav-btn is-active" data-tab="home" data-i18n="nav.home">introduction</button>
-          <button class="nav-btn" data-tab="projects" data-i18n="nav.projects">personal projects</button>
-          <button class="nav-btn" data-tab="experience" data-i18n="nav.experience">experience</button>
-          <button class="nav-btn" data-tab="resources" data-i18n="nav.resources">resources</button>
-          <button class="nav-btn" data-tab="music" data-i18n="nav.music">music</button>
-          <button class="nav-btn" data-tab="blog" data-i18n="nav.blog">blog</button>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-          <div class="sidebar-actions">
-            <a class="button button-icon" href="mailto:hello@example.com?subject=send%20a%20copy%20of%20your%20CV%20please">
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 16l-5-5 1.41-1.41L11 12.17V4h2v8.17l2.59-2.58L17 11l-5 5zm-7 2h14v2H5v-2z"/></svg>
-              <span data-i18n="nav.getCv">get cv</span>
-            </a>
-            <div class="socials">
-              <a class="icon-link" rel="me" href="https://github.com/your-username" aria-label="GitHub" title="GitHub" data-tooltip="check out my github repos." data-i18n-tooltip="tooltip.github">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M12 0C5.373 0 0 5.373 0 12a12 12 0 0 0 8.207 11.387c.6.111.793-.261.793-.577v-2.234c-3.338.727-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.808 1.305 3.493.998.107-.776.418-1.305.762-1.604-2.665-.304-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.304-.535-1.525.117-3.177 0 0 1.008-.322 3.301 1.23A11.52 11.52 0 0 1 12 5.8c1.02.005 2.047.138 3.006.404 2.292-1.552 3.3-1.23 3.3-1.23.653 1.653.242 2.874.118 3.177.768.84 1.236 1.91 1.236 3.22 0 4.609-2.806 5.626-5.479 5.922.43.372.823 1.102.823 2.222v3.293c0 .319.192.688.801.576A12.004 12.004 0 0 0 24 12c0-6.627-5.373-12-12-12Z" />
-                </svg>
+    <header class="site-nav" id="site-nav">
+      <a class="brand" href="#home" aria-label="Maria Pereira — home">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6 2 12l6 6 1.4-1.4Zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4Z"/></svg>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-link" href="https://github.com/M4r1aP" target="_blank" rel="noopener me" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.373 0 0 5.373 0 12a12 12 0 0 0 8.207 11.387c.6.111.793-.261.793-.577v-2.234c-3.338.727-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.808 1.305 3.493.998.107-.776.418-1.305.762-1.604-2.665-.304-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.304-.535-1.525.117-3.177 0 0 1.008-.322 3.301 1.23A11.52 11.52 0 0 1 12 5.8c1.02.005 2.047.138 3.006.404 2.292-1.552 3.3-1.23 3.3-1.23.653 1.653.242 2.874.118 3.177.768.84 1.236 1.91 1.236 3.22 0 4.609-2.806 5.626-5.479 5.922.43.372.823 1.102.823 2.222v3.293c0 .319.192.688.801.576A12.004 12.004 0 0 0 24 12c0-6.627-5.373-12-12-12Z"/></svg>
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/in/maria-pereira-b46528319/" target="_blank" rel="noopener me" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.978 0 1.778-.773 1.778-1.729V1.729C24 .774 23.2 0 22.225 0ZM7.119 20.452H3.555V9h3.564v11.452ZM5.337 7.433a2.065 2.065 0 1 1 0-4.129 2.065 2.065 0 0 1 0 4.129ZM20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286Z"/></svg>
+        </a>
+        <button class="icon-link theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0-15 1 3h-2l1-3Zm0 20 1-3h-2l1 3ZM2 12l3-1v2l-3-1Zm20 0-3-1v2l3-1ZM4.9 4.9l3 1-1.4 1.4-1.6-2.4Zm14.2 14.2-3-1 1.4-1.4 1.6 2.4ZM4.9 19.1l1.6-2.4 1.4 1.4-3 1Zm14.2-14.2-1.6 2.4-1.4-1.4 3-1Z"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.1 22a10 10 0 0 1-9.9-8.6 10 10 0 1 0 11.4 11.4 9.9 9.9 0 0 1-1.5-2.8Z"/></svg>
+        </button>
+        <button class="icon-link nav-burger" id="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ── Hero ─────────────────────────────────────────── -->
+      <section class="hero" id="home">
+        <div class="hero-inner">
+          <div class="hero-text" data-reveal>
+            <p class="hero-hi">Hi, I'm</p>
+            <h1 class="hero-name">Maria Pereira</h1>
+            <p class="hero-role">Computer Science Student</p>
+            <p class="hero-tag">I build, explore and create.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects">View My Projects</a>
+              <a class="btn btn-ghost" href="assets/documents/cv_latest.pdf" download>Download CV</a>
+            </div>
+            <div class="hero-socials">
+              <a class="icon-link icon-link-lg" href="https://github.com/M4r1aP" target="_blank" rel="noopener me" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.373 0 0 5.373 0 12a12 12 0 0 0 8.207 11.387c.6.111.793-.261.793-.577v-2.234c-3.338.727-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.808 1.305 3.493.998.107-.776.418-1.305.762-1.604-2.665-.304-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.304-.535-1.525.117-3.177 0 0 1.008-.322 3.301 1.23A11.52 11.52 0 0 1 12 5.8c1.02.005 2.047.138 3.006.404 2.292-1.552 3.3-1.23 3.3-1.23.653 1.653.242 2.874.118 3.177.768.84 1.236 1.91 1.236 3.22 0 4.609-2.806 5.626-5.479 5.922.43.372.823 1.102.823 2.222v3.293c0 .319.192.688.801.576A12.004 12.004 0 0 0 24 12c0-6.627-5.373-12-12-12Z"/></svg>
               </a>
-              <a class="icon-link" rel="me" href="https://www.linkedin.com/in/your-username" aria-label="LinkedIn" title="LinkedIn" data-tooltip="connect with me on LinkedIn." data-i18n-tooltip="tooltip.linkedin">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.978 0 1.778-.773 1.778-1.729V1.729C24 .774 23.2 0 22.225 0ZM7.119 20.452H3.555V9h3.564v11.452ZM5.337 7.433a2.065 2.065 0 1 1 0-4.129 2.065 2.065 0 0 1 0 4.129ZM20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286Z" />
-                </svg>
-              </a>
-              <!-- <a class="icon-link" href="https://instagram.com/your.username" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.9A3.85 3.85 0 0 0 3.9 7.75v8.5A3.85 3.85 0 0 0 7.75 20.1h8.5a3.85 3.85 0 0 0 3.85-3.85v-8.5a3.85 3.85 0 0 0-3.85-3.85h-8.5Zm9.03 1.45a1.18 1.18 0 1 1 0 2.36 1.18 1.18 0 0 1 0-2.36ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.9A3.1 3.1 0 1 0 12 15.1 3.1 3.1 0 0 0 12 8.9Z" />
-                </svg>
-              </a> -->
-              <!-- <a class="icon-link" href="https://soundcloud.com/your-username" aria-label="SoundCloud">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M9.2 8.6c.34 0 .62.28.62.62v6.98a.62.62 0 1 1-1.24 0V9.22c0-.34.28-.62.62-.62Zm-2.08.95c.34 0 .62.28.62.62v6.03a.62.62 0 1 1-1.24 0v-6.03c0-.34.28-.62.62-.62Zm-2.08 1.3c.34 0 .62.28.62.62v4.73a.62.62 0 1 1-1.24 0v-4.73c0-.34.28-.62.62-.62Zm-2.08 1.65c.34 0 .62.28.62.62v3.08a.62.62 0 1 1-1.24 0v-3.08c0-.34.28-.62.62-.62Zm9.04 3.8h7.07a2.14 2.14 0 0 0 .34-4.26 3.56 3.56 0 0 0-3.31-2.25 3.6 3.6 0 0 0-1.62.39A4.4 4.4 0 0 0 11.99 8a.62.62 0 1 0 0 8.26Z" />
-                </svg>
-              </a> -->
-              <button class="icon-link info-button" id="info-button" type="button" aria-label="Info page" title="info" data-tooltip="learn more about me through my link-tree." data-i18n-aria="aria.info" data-i18n-tooltip="tooltip.info">
-                <svg class="info-button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2.182c5.423 0 9.818 4.395 9.818 9.818 0 5.423-4.395 9.818-9.818 9.818-5.423 0-9.818-4.395-9.818-9.818C2.182 6.577 6.577 2.182 12 2.182zm-.545 4.363a1.636 1.636 0 1 0 1.09 0v.002zm-.273 3.819v7.272h1.636V10.364h-1.636z"/>
-                </svg>
-              </button>
-              <button class="icon-link apps-button" id="apps-button" type="button" aria-label="Apps" title="apps" aria-haspopup="dialog" aria-expanded="false" aria-controls="app-switcher" data-tooltip="a collection of small projects and web-apps I've built." data-i18n-aria="aria.apps" data-i18n-tooltip="tooltip.apps">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/>
-                </svg>
-              </button>
-              <button class="icon-link search-button" id="search-button" type="button" aria-label="Search" title="search" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-search" data-tooltip="search the site (⌘K)." data-i18n-aria="aria.search" data-i18n-tooltip="tooltip.search">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/>
-                </svg>
-              </button>
-              <a class="icon-link" href="settings" aria-label="Settings" title="settings" data-tooltip="manage your account and site settings." data-i18n-aria="aria.settings" data-i18n-tooltip="tooltip.settings">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96a7.02 7.02 0 0 0-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.48.48 0 0 0-.59.22L2.74 8.87a.47.47 0 0 0 .12.61l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.47.47 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.37 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.57 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.47.47 0 0 0-.12-.61l-2.01-1.58zM12 15.6a3.6 3.6 0 1 1 0-7.2 3.6 3.6 0 0 1 0 7.2z"/>
-                </svg>
+              <a class="icon-link icon-link-lg" href="https://www.linkedin.com/in/maria-pereira-b46528319/" target="_blank" rel="noopener me" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.978 0 1.778-.773 1.778-1.729V1.729C24 .774 23.2 0 22.225 0ZM7.119 20.452H3.555V9h3.564v11.452ZM5.337 7.433a2.065 2.065 0 1 1 0-4.129 2.065 2.065 0 0 1 0 4.129ZM20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286Z"/></svg>
               </a>
             </div>
           </div>
-        </aside>
 
-        <section class="content" id="content">
-          <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-          <div class="content-bg"></div>
-          <canvas id="hero-3d" class="hero-3d-canvas" aria-hidden="true" hidden></canvas>
-          <div class="animals-layer" id="animals-layer" aria-hidden="true"></div>
-          <header class="tab-title-wrap">
-            <h1 class="welcome shared-title">
-              <span id="typed-title">welcome to my page!!</span>
-              <img src="assets/images/turtleshrunk.png" alt="Turtle" class="turtle-inline turtle-cursor" />
-            </h1>
-          </header>
+          <div class="hero-terminal" data-reveal>
+            <div class="terminal" id="terminal">
+              <div class="terminal-bar">
+                <span class="terminal-dot terminal-dot--purple" aria-hidden="true"></span>
+                <span class="terminal-dot terminal-dot--cyan" aria-hidden="true"></span>
+                <span class="terminal-dot terminal-dot--turquoise" aria-hidden="true"></span>
+                <span class="terminal-title">maria@portfolio:~</span>
+              </div>
+              <div class="terminal-body" id="terminal-body">
+                <noscript>
+                  <p class="terminal-line">&gt; hello world!</p>
+                  <p class="terminal-line">&gt; welcome to my website</p>
+                </noscript>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span></a>
+      </section>
 
-          <section class="tab is-active" id="tab-home">
-            <section class="px-hero" id="pixel-hero">
-              <canvas id="pixel-canvas" aria-hidden="true"></canvas>
-              <div class="px-hero-scrim" aria-hidden="true"></div>
-              <div class="px-hero-overlay">
-                <p class="px-hero-kicker" data-i18n="hero.kicker">hello — welcome to my world</p>
-                <h2 class="px-hero-title" data-i18n="hero.title">Your Name</h2>
-                <p class="px-hero-sub" data-i18n="hero.sub">Computer Science student who loves building things. Scroll down to explore my projects, skills and CV.</p>
-                <div class="px-hero-cta">
-                  <button type="button" class="nav-btn px-cta px-cta-primary" data-tab="projects" data-i18n="hero.projects">view projects</button>
-                  <a class="px-cta" href="assets/documents/cv_latest.pdf" download data-i18n="hero.cv">download cv</a>
-                  <a class="px-cta" href="https://github.com/M4r1aP" target="_blank" rel="noopener">github</a>
-                  <a class="px-cta" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin</a>
-                  <a class="px-cta" href="mailto:hello@example.com" data-i18n="hero.contact">get in touch</a>
+      <!-- ── About ────────────────────────────────────────── -->
+      <section class="section" id="about">
+        <div class="panel about-panel" data-reveal>
+          <p class="section-kicker">01 — about</p>
+          <h2 class="section-title">A bit about me.</h2>
+          <p class="about-text">
+            I'm Maria — a second-year MSci Computer Science student at City St George's,
+            University of London, based in London. I like building things that actually
+            get used: little tools, games, apps. I'm happiest when I'm picking something
+            apart to see how it works, then making it work better.
+          </p>
+          <p class="about-text">
+            Outside of uni I work part-time behind the bar at J D Wetherspoon, and I'm part
+            of the City AI Collective's Machine Learning &amp; AI club — doing an ML course
+            and building a capstone website on the side. I speak Portuguese natively and
+            English fluently.
+          </p>
+          <a class="btn btn-ghost" href="cv/">Learn More</a>
+        </div>
+      </section>
+
+      <!-- ── Projects ─────────────────────────────────────── -->
+      <section class="section" id="projects">
+        <div class="section-head" data-reveal>
+          <p class="section-kicker">02 — projects</p>
+          <h2 class="section-title">Selected work</h2>
+          <p class="section-sub">A few things I've built — hover or tap a card to take a closer look.</p>
+        </div>
+
+        <!-- To add/edit a project: copy one <article class="project-card"> block below.
+             Change the <img src> (put your screenshot in assets/images/projects/),
+             the title, description, tech <li> chips and the GitHub/demo links. -->
+        <div class="projects-layout">
+          <article class="project-card project-card--featured tilt" data-reveal tabindex="0">
+            <div class="project-media">
+              <img src="assets/images/portfolio/shot-1.jpg" alt="Weather Forecast System project preview" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Weather Forecast System</h3>
+              <p class="project-desc">A Python/Tkinter desktop app that shows current conditions and 24-hour forecasts via the OpenWeatherMap API, with weather news from NewsAPI, saved cities in SQLite, forecast graphs and interactive Folium maps — currently being extended with a disaster-risk prediction prototype.</p>
+              <ul class="project-tech" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>SQLite</li>
+                <li>OpenWeatherMap API</li>
+                <li>Folium</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-small btn-primary" href="https://github.com/M4r1aP/weather-forecast-system" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="projects-side">
+            <article class="project-card tilt" data-reveal tabindex="0">
+              <div class="project-media">
+                <img src="assets/images/portfolio/shot-2.jpg" alt="Java Game project preview" loading="lazy" />
+              </div>
+              <div class="project-info">
+                <h3 class="project-name">Java Game</h3>
+                <p class="project-desc">University project: a three-level 2D platform game with shared level logic, collision and door classes, collectibles, hazards, lives, lever-operated exits and camera tracking.</p>
+                <ul class="project-tech" aria-label="Technologies used">
+                  <li>Java</li>
+                  <li>CityEngine</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn-small btn-ghost" href="https://github.com/M4r1aP/JavaGameUni" target="_blank" rel="noopener">GitHub</a>
                 </div>
               </div>
-              <div class="px-scroll-cue" aria-hidden="true"><span data-i18n="hero.scroll">scroll</span><i></i></div>
-            </section>
-
-            <div class="home-sections">
-              <span class="hs-orb" data-parallax="0.1" style="width:280px;height:280px;left:-80px;top:12%;background:radial-gradient(circle, rgba(119,65,207,0.5), transparent 70%)" aria-hidden="true"></span>
-              <span class="hs-orb" data-parallax="-0.08" style="width:320px;height:320px;right:-100px;top:38%;background:radial-gradient(circle, rgba(0,168,224,0.45), transparent 70%)" aria-hidden="true"></span>
-              <span class="hs-orb" data-parallax="0.06" style="width:260px;height:260px;left:-60px;bottom:4%;background:radial-gradient(circle, rgba(20,186,196,0.4), transparent 70%)" aria-hidden="true"></span>
-
-              <section class="hs-block" data-reveal="fade-up">
-                <h2 class="hs-title gradient-text" data-i18n="hs.projects.title">selected work</h2>
-                <p class="hs-sub" data-i18n="hs.projects.sub">A few projects I'm proud of — open the full list for descriptions, stacks and links.</p>
-                <div class="hs-cards">
-                  <button type="button" class="card hs-card nav-btn" data-tab="projects" data-reveal="zoom">
-                    <img class="card-image" src="assets/images/home-carousel/placeholder-1.jpg" alt="" loading="lazy" />
-                    <h3 data-i18n="hs.p1.title">project one</h3>
-                    <p data-i18n="hs.p1.desc">Replace with your own project.</p>
-                    <span class="hs-card-tag" data-i18n="hs.tag.web">web</span>
-                  </button>
-                  <button type="button" class="card hs-card nav-btn" data-tab="projects" data-reveal="zoom">
-                    <img class="card-image" src="assets/images/home-carousel/placeholder-2.jpg" alt="" loading="lazy" />
-                    <h3 data-i18n="hs.p2.title">project two</h3>
-                    <p data-i18n="hs.p2.desc">Replace with your own project.</p>
-                    <span class="hs-card-tag" data-i18n="hs.tag.web">web</span>
-                  </button>
-                  <button type="button" class="card hs-card nav-btn" data-tab="projects" data-reveal="zoom">
-                    <img class="card-image" src="assets/images/home-carousel/placeholder-3.jpg" alt="" loading="lazy" />
-                    <h3 data-i18n="hs.p3.title">project three</h3>
-                    <p data-i18n="hs.p3.desc">Replace with your own project.</p>
-                    <span class="hs-card-tag" data-i18n="hs.tag.web">web</span>
-                  </button>
-                </div>
-              </section>
-
-              <section class="hs-block" data-reveal="fade-left">
-                <h2 class="hs-title gradient-text" data-i18n="hs.skills.title">skills &amp; tools</h2>
-                <p class="hs-sub" data-i18n="hs.skills.sub">Languages, frameworks and tools I reach for.</p>
-                <div class="hs-chips" data-reveal="fade-up">
-                  <span class="hs-chip">Python</span>
-                  <span class="hs-chip">JavaScript</span>
-                  <span class="hs-chip">TypeScript</span>
-                  <span class="hs-chip">SQL</span>
-                  <span class="hs-chip">R</span>
-                  <span class="hs-chip">HTML/CSS</span>
-                  <span class="hs-chip">Git</span>
-                  <span class="hs-chip">Linux</span>
-                </div>
-              </section>
-
-              <section class="hs-block" data-reveal="fade-right">
-                <h2 class="hs-title gradient-text" data-i18n="hs.certs.title">certificates &amp; cv</h2>
-                <div class="hs-link-cards">
-                  <a class="hs-link-card" href="cv/awards/">
-                    <strong data-i18n="hs.certs.awards">awards &amp; certificates</strong>
-                    <span data-i18n="hs.certs.awardsSub">Courses, certifications and achievements.</span>
-                  </a>
-                  <a class="hs-link-card" href="cv/skills/">
-                    <strong data-i18n="hs.certs.skills">technical skills</strong>
-                    <span data-i18n="hs.certs.skillsSub">Languages and tools, in detail.</span>
-                  </a>
-                  <a class="hs-link-card" href="cv/">
-                    <strong data-i18n="hs.certs.cv">full cv</strong>
-                    <span data-i18n="hs.certs.cvSub">View online or download the PDF.</span>
-                  </a>
-                </div>
-              </section>
-
-              <section class="hs-block hs-contact" data-reveal="fade-up">
-                <h2 class="hs-title" data-i18n="hs.contact.title">let's build something together</h2>
-                <p class="hs-sub" data-i18n="hs.contact.sub">Recruiters, collaborators, or just curious — my inbox is open.</p>
-                <div class="px-hero-cta">
-                  <a class="px-cta px-cta-primary" href="mailto:hello@example.com" data-i18n="hero.contact">get in touch</a>
-                  <a class="px-cta" href="https://github.com/M4r1aP" target="_blank" rel="noopener">github</a>
-                  <a class="px-cta" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin</a>
-                  <a class="px-cta" href="assets/documents/cv_latest.pdf" download data-i18n="hero.cv">download cv</a>
-                </div>
-              </section>
-            </div>
-
-            <article class="intro-card markdown-content" id="home-markdown"></article>
-          </section>
-
-          <section class="tab" id="tab-projects">
-            <article class="markdown-content section-markdown" id="projects-markdown"></article>
-            <div class="blog-filters" id="projects-filters">
-              <label class="blog-filter-label" for="projects-tag-filter" data-i18n="filter.tag">tag</label>
-              <select id="projects-tag-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allTags">all tags</option>
-              </select>
-
-              <label class="blog-filter-label" for="projects-year-filter" data-i18n="filter.year">year</label>
-              <select id="projects-year-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allYears">all years</option>
-              </select>
-
-              <input id="projects-search" class="blog-filter-search" type="search" placeholder="search…" aria-label="Search projects" data-i18n-placeholder="filter.search" data-i18n-aria="aria.searchProjects" />
-            </div>
-            <div class="cards" id="projects-grid"></div>
-          </section>
-
-          <section class="tab" id="tab-experience">
-            <article class="markdown-content section-markdown" id="experience-markdown"></article>
-            <div class="blog-filters" id="experience-filters">
-              <label class="blog-filter-label" for="experience-tag-filter" data-i18n="filter.tag">tag</label>
-              <select id="experience-tag-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allRoles">all tags</option>
-              </select>
-
-              <label class="blog-filter-label" for="experience-year-filter" data-i18n="filter.year">year</label>
-              <select id="experience-year-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allYears">all years</option>
-              </select>
-
-              <input id="experience-search" class="blog-filter-search" type="search" placeholder="search…" aria-label="Search experience" data-i18n-placeholder="filter.search" data-i18n-aria="aria.searchExperience" />
-            </div>
-            <div class="cards experience-cards" id="experience-grid"></div>
-          </section>
-
-          <section class="tab" id="tab-resources">
-            <article class="markdown-content section-markdown" id="resources-markdown"></article>
-            <div class="blog-filters" id="resources-filters">
-              <label class="blog-filter-label" for="resources-tag-filter" data-i18n="filter.tag">tag</label>
-              <select id="resources-tag-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allTags">all tags</option>
-              </select>
-
-              <label class="blog-filter-label" for="resources-year-filter" data-i18n="filter.year">year</label>
-              <select id="resources-year-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allYears">all years</option>
-              </select>
-
-              <input id="resources-search" class="blog-filter-search" type="search" placeholder="search…" aria-label="Search resources" data-i18n-placeholder="filter.search" data-i18n-aria="aria.searchResources" />
-            </div>
-            <div class="cards" id="resources-grid"></div>
-          </section>
-
-          <section class="tab" id="tab-blog">
-            <article class="markdown-content section-markdown" id="blog-markdown"></article>
-            <div class="blog-filters" id="blog-filters">
-              <label class="blog-filter-label" for="blog-tag-filter" data-i18n="filter.tag">tag</label>
-              <select id="blog-tag-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allTags">all tags</option>
-              </select>
-
-              <label class="blog-filter-label" for="blog-year-filter" data-i18n="filter.year">year</label>
-              <select id="blog-year-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allYears">all years</option>
-              </select>
-
-              <input id="blog-search" class="blog-filter-search" type="search" placeholder="search…" aria-label="Search blog posts" data-i18n-placeholder="filter.search" data-i18n-aria="aria.searchBlog" />
-            </div>
-            <div class="cards" id="blog-grid"></div>
-          </section>
-
-          <section class="tab" id="tab-post">
-            <article class="post-page-shell section-markdown">
-              <div class="post-page-actions">
-                <button class="open-btn post-back-btn" id="post-back-button" type="button" data-i18n="btn.backToBlog">back to blog</button>
-              </div>
-              <p class="post-page-kicker" id="post-page-kicker"></p>
-              <h2 class="post-page-title" id="post-page-title"></h2>
-              <p class="modal-meta post-page-meta" id="post-page-meta"></p>
-              <div id="post-page-content" class="markdown-content blog-modal-content"></div>
             </article>
-          </section>
 
-          <section class="tab" id="tab-music">
-            <article class="markdown-content section-markdown" id="music-markdown"></article>
-            <div class="blog-filters" id="music-filters">
-              <label class="blog-filter-label" for="music-tag-filter" data-i18n="filter.tag">tag</label>
-              <select id="music-tag-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allTags">all tags</option>
-              </select>
+            <article class="project-card tilt" data-reveal tabindex="0">
+              <div class="project-media">
+                <img src="assets/images/portfolio/shot-3.jpg" alt="Study Tracker project preview" loading="lazy" />
+              </div>
+              <div class="project-info">
+                <h3 class="project-name">Study Tracker</h3>
+                <p class="project-desc">In progress: a command-line study tracker with a Java Task class storing task names and completion status, and a menu to add, view and complete tasks.</p>
+                <ul class="project-tech" aria-label="Technologies used">
+                  <li>Java</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn-small btn-ghost" href="https://github.com/M4r1aP/study-tracker" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
 
-              <label class="blog-filter-label" for="music-year-filter" data-i18n="filter.year">year</label>
-              <select id="music-year-filter" class="blog-filter-select">
-                <option value="" data-i18n="filter.allYears">all years</option>
-              </select>
+        <div class="section-more" data-reveal>
+          <a class="btn btn-ghost" href="https://github.com/M4r1aP?tab=repositories" target="_blank" rel="noopener">View all projects on GitHub</a>
+        </div>
+      </section>
 
-              <input id="music-search" class="blog-filter-search" type="search" placeholder="search…" aria-label="Search music" data-i18n-placeholder="filter.search" data-i18n-aria="aria.searchMusic" />
+      <!-- ── Skills ───────────────────────────────────────── -->
+      <section class="section" id="skills">
+        <div class="section-head" data-reveal>
+          <p class="section-kicker">03 — skills</p>
+          <h2 class="section-title">Skills &amp; tools</h2>
+          <p class="section-sub">The languages and tools I reach for most.</p>
+        </div>
+        <ul class="skills-grid" data-reveal>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy" /><span>Python</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" loading="lazy" /><span>Java</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="" loading="lazy" /><span>C++</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" loading="lazy" /><span>JavaScript</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" loading="lazy" /><span>HTML</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" loading="lazy" /><span>CSS</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" loading="lazy" /><span>SQL</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" loading="lazy" /><span>Git</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" loading="lazy" /><span>GitHub</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="" loading="lazy" /><span>VS Code</span></li>
+          <li class="skill-tile tilt" tabindex="0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="" loading="lazy" /><span>IntelliJ</span></li>
+        </ul>
+      </section>
+
+      <!-- ── Certificates ─────────────────────────────────── -->
+      <section class="section" id="certificates">
+        <div class="section-head" data-reveal>
+          <p class="section-kicker">04 — certificates</p>
+          <h2 class="section-title">Certificates &amp; achievements</h2>
+          <p class="section-sub">Courses and programmes I've finished so far.</p>
+        </div>
+        <!-- To add a certificate: copy a <article class="cert-card"> block, fill in name /
+             issuer / date, and add a "View certificate" button pointing at your PDF
+             (e.g. assets/documents/certificates/my-cert.pdf). Replace the dashed
+             placeholder card when you have one. -->
+        <div class="certs-grid">
+          <article class="cert-card" data-reveal>
+            <div class="cert-body">
+              <h3 class="cert-name">Software Engineering Job Simulation</h3>
+              <p class="cert-issuer">J.P. Morgan — via Forage</p>
+              <p class="cert-date">Oct 2024 · Tasks 2 &amp; 3 completed — set up the local environment, fixed the supplied web app and used the Perspective library to graph live trader data</p>
+              <div class="project-links">
+                <a class="btn btn-small btn-ghost" href="https://github.com/M4r1aP/forage-jpmc-swe-task-2" target="_blank" rel="noopener">Task 2 repo</a>
+                <a class="btn btn-small btn-ghost" href="https://github.com/M4r1aP/forage-jpmc-swe-task-3" target="_blank" rel="noopener">Task 3 repo</a>
+              </div>
             </div>
-            <div class="cards" id="music-grid"></div>
-          </section>
+          </article>
+          <article class="cert-card" data-reveal>
+            <div class="cert-body">
+              <h3 class="cert-name">Cloud Computing Work Experience</h3>
+              <p class="cert-issuer">Amazon — via Springpod</p>
+              <p class="cert-date">Oct 2026 · Completed online work experience on cloud computing concepts and their uses, and prepared a client pitch on AWS using Snap as a case study</p>
+            </div>
+          </article>
+          <article class="cert-card" data-reveal>
+            <div class="cert-body">
+              <h3 class="cert-name">AND She Can Bootcamp — EcoChique team project</h3>
+              <p class="cert-issuer">ANDigital</p>
+              <p class="cert-date">2024 · Led research into sustainable-fashion challenges (SWOT analysis), wireframed and prototyped in Figma, and presented at ANDigital's office</p>
+            </div>
+          </article>
+          <!-- Placeholder: drop a certificate PDF into assets/documents/certificates/ and point the link at it. -->
+          <article class="cert-card cert-card--placeholder" data-reveal>
+            <div class="cert-body">
+              <h3 class="cert-name">Certificate title</h3>
+              <p class="cert-issuer">Issuing organisation</p>
+              <p class="cert-date">Date obtained</p>
+              <p class="cert-placeholder-note">Placeholder — add your certificate file and link it here.</p>
+            </div>
+          </article>
+        </div>
+      </section>
 
-          <section class="tab" id="tab-info">
-            <article class="markdown-content section-markdown" id="info-markdown"></article>
-          </section>
-
-          <section class="tab" id="tab-releases">
-            <article class="markdown-content section-markdown" id="releases-markdown"></article>
-          </section>
-
-          <section class="tab" id="tab-settings">
-            <article class="markdown-content section-markdown" id="settings-markdown"></article>
-          </section>
-
-          <section class="tab" id="tab-apps">
-            <article class="markdown-content section-markdown" id="apps-markdown"></article>
-          </section>
-
-          <section class="tab" id="tab-textbook-project">
-            <article class="markdown-content section-markdown" id="textbook-project-markdown"></article>
-          </section>
-        </section>
-      </div>
-      <footer class="site-footer" role="contentinfo"></footer>
+      <!-- ── Contact ──────────────────────────────────────── -->
+      <section class="section" id="contact">
+        <div class="panel contact-panel" data-reveal>
+          <p class="section-kicker">05 — contact</p>
+          <h2 class="section-title">Get in touch!</h2>
+          <p class="section-sub">Feel free to reach out — I'd love to connect!</p>
+          <div class="contact-links">
+            <a class="contact-link" href="https://github.com/M4r1aP" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.373 0 0 5.373 0 12a12 12 0 0 0 8.207 11.387c.6.111.793-.261.793-.577v-2.234c-3.338.727-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.808 1.305 3.493.998.107-.776.418-1.305.762-1.604-2.665-.304-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.304-.535-1.525.117-3.177 0 0 1.008-.322 3.301 1.23A11.52 11.52 0 0 1 12 5.8c1.02.005 2.047.138 3.006.404 2.292-1.552 3.3-1.23 3.3-1.23.653 1.653.242 2.874.118 3.177.768.84 1.236 1.91 1.236 3.22 0 4.609-2.806 5.626-5.479 5.922.43.372.823 1.102.823 2.222v3.293c0 .319.192.688.801.576A12.004 12.004 0 0 0 24 12c0-6.627-5.373-12-12-12Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/maria-pereira-b46528319/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.978 0 1.778-.773 1.778-1.729V1.729C24 .774 23.2 0 22.225 0ZM7.119 20.452H3.555V9h3.564v11.452ZM5.337 7.433a2.065 2.065 0 1 1 0-4.129 2.065 2.065 0 0 1 0 4.129ZM20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="contact-link" href="mailto:16p.maria@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <dialog id="project-modal" class="modal">
-      <article class="modal-card">
-        <button class="modal-close" id="modal-close" aria-label="Close" data-i18n="btn.close" data-i18n-aria="aria.close">close</button>
-        <h3 id="modal-title"></h3>
-        <p class="modal-meta" id="modal-meta"></p>
-        <div class="modal-gallery-wrap">
-          <button class="gallery-nav" id="gallery-prev" aria-label="Previous image" data-i18n-aria="aria.prevImage">‹</button>
-          <img id="modal-image" src="" alt="" class="modal-image" />
-          <button class="gallery-nav" id="gallery-next" aria-label="Next image" data-i18n-aria="aria.nextImage">›</button>
-        </div>
-        <div class="chips" id="modal-skills"></div>
-        <p id="modal-description" class="modal-description"></p>
-        <p id="modal-details" class="modal-details"></p>
-        <div class="actions" id="modal-links"></div>
-      </article>
-    </dialog>
+    <footer class="site-footer">
+      <p>© <span id="footer-year">2026</span> Maria Pereira · Built with HTML, CSS &amp; JavaScript</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="portfolio/">Portfolio</a>
+        <a href="cv/">CV</a>
+        <a href="https://github.com/M4r1aP" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </footer>
 
-    <dialog id="experience-modal" class="modal exp-modal">
-      <article class="modal-card">
-        <button class="modal-close" id="experience-modal-close" aria-label="Close" data-i18n="btn.close" data-i18n-aria="aria.close">close</button>
-        <img id="experience-modal-image" class="exp-modal-image" src="" alt="" />
-        <h3 id="experience-modal-title"></h3>
-        <p class="modal-meta" id="experience-modal-meta"></p>
-        <p id="experience-modal-description" class="modal-description"></p>
-      </article>
-    </dialog>
-
-    <dialog id="image-lightbox" class="lightbox">
-      <div class="lightbox-card">
-        <div class="lightbox-controls">
-          <button id="zoom-out" class="lightbox-btn" aria-label="Zoom out" data-i18n-aria="aria.zoomOut">-</button>
-          <button id="zoom-reset" class="lightbox-btn" aria-label="Reset zoom" data-i18n-aria="aria.zoomReset">100%</button>
-          <button id="zoom-in" class="lightbox-btn" aria-label="Zoom in" data-i18n-aria="aria.zoomIn">+</button>
-          <button id="lightbox-close" class="lightbox-btn" aria-label="Close" data-i18n="btn.close" data-i18n-aria="aria.close">close</button>
-        </div>
-        <div class="lightbox-image-wrap" id="lightbox-image-wrap">
-          <img id="lightbox-image" class="lightbox-image" src="" alt="" />
-        </div>
-      </div>
-    </dialog>
-
-    <dialog id="blog-modal" class="modal">
-      <article class="modal-card">
-        <button class="modal-close" id="blog-modal-close" aria-label="Close" data-i18n="btn.close" data-i18n-aria="aria.close">close</button>
-        <h3 id="blog-modal-title"></h3>
-        <p class="modal-meta" id="blog-modal-meta"></p>
-        <article id="blog-modal-content" class="markdown-content blog-modal-content"></article>
-      </article>
-    </dialog>
-
-    <div id="app-switcher-backdrop" class="app-switcher-backdrop" hidden></div>
-    <div id="app-switcher" class="app-switcher" role="dialog" aria-modal="false" aria-labelledby="app-switcher-title" hidden>
-      <div class="app-switcher-header">
-        <h2 id="app-switcher-title" class="app-switcher-title" data-i18n="apps.title">apps</h2>
-        <a class="app-switcher-all" href="apps" aria-label="See all apps" title="see all apps" data-i18n-aria="aria.seeAllApps" data-i18n-title="apps.seeAll">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z"/>
-          </svg>
-        </a>
-      </div>
-      <div class="app-switcher-grid" id="app-switcher-grid"></div>
-    </div>
-
-    <div id="settings-popover-backdrop" class="settings-popover-backdrop" hidden></div>
-    <div id="settings-popover" class="settings-popover" role="dialog" aria-modal="false" aria-labelledby="settings-popover-title" hidden>
-      <div class="settings-popover-header">
-        <div class="settings-popover-heading">
-          <h2 id="settings-popover-title" class="settings-popover-title" data-i18n="title.settings">settings</h2>
-          <kbd class="settings-shortcut-kbd" id="settings-popover-shortcut" aria-hidden="true"></kbd>
-        </div>
-        <a
-          class="settings-popover-open"
-          href="settings"
-          id="settings-popover-open"
-          aria-label="Open full settings page"
-          title="open full settings page"
-          data-i18n-aria="aria.openSettings"
-          data-i18n-title="settings.openFull"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z"/>
-          </svg>
-        </a>
-      </div>
-      <div class="settings-popover-body" id="settings-popover-body"></div>
-    </div>
-
-    <div id="site-search-backdrop" class="site-search-backdrop" hidden></div>
-    <div id="site-search" class="site-search" role="dialog" aria-modal="true" aria-labelledby="site-search-label" hidden>
-      <div class="site-search-card">
-        <div class="site-search-input-row">
-          <svg class="site-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/>
-          </svg>
-          <input
-            id="site-search-input"
-            class="site-search-input"
-            type="search"
-            placeholder="search the site…"
-            autocomplete="off"
-            spellcheck="false"
-            aria-label="Search"
-            data-i18n-placeholder="search.placeholder"
-            data-i18n-aria="aria.search"
-          />
-          <kbd class="site-search-kbd">esc</kbd>
-        </div>
-        <div class="site-search-tags" id="site-search-tags" role="tablist" aria-label="Filter by type" data-i18n-aria="aria.filterType"></div>
-        <div class="site-search-results" id="site-search-results" role="listbox" aria-labelledby="site-search-label"></div>
-        <div class="site-search-footer">
-          <span id="site-search-label" class="site-search-hint" data-i18n-html="search.hint">
-            <kbd>↑</kbd><kbd>↓</kbd> navigate
-            <kbd>↵</kbd> open
-            <kbd>esc</kbd> close
-          </span>
-          <span class="site-search-count" id="site-search-count"></span>
-        </div>
-      </div>
-    </div>
-
-    <div id="custom-cursor" class="custom-cursor" aria-hidden="true">🚀</div>
-
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-    <script src="assets/js/highlight/highlight.min.js"></script>
-    <script src="assets/js/highlight/languages/javascript.min.js"></script>
-    <script src="assets/js/highlight/languages/typescript.min.js"></script>
-    <script src="assets/js/highlight/languages/python.min.js"></script>
-    <script src="assets/js/highlight/languages/sql.min.js"></script>
-    <script src="assets/js/highlight/languages/r.min.js"></script>
-    <script src="assets/js/highlight/languages/bash.min.js"></script>
-    <script src="assets/js/highlight/languages/json.min.js"></script>
-    <script src="assets/js/reveal.js?v=20260912"></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", function() {
-        const pageHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const baseBubbles = 15;
-        const maxBubbles = 50;
-        const bubblesCount = Math.ceil(baseBubbles + (pageHeight / 1500));
-        window.bubblesConfig = { trailLength: Math.min(bubblesCount, maxBubbles) };
-      });
-    </script>
-    <script src="assets/js/bubbles.js?v=20260907f"></script>
-    <script src="assets/js/carousel.js?v=20260823"></script>
-    <script src="assets/js/i18n.js?v=20260915"></script>
-    <script src="assets/js/seo.js?v=20260915b"></script>
-    <script src="assets/js/theme.js?v=20260915"></script>
-    <script src="assets/js/cursor.js?v=20260913b"></script>
-    <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
-    <script type="module" src="assets/js/hero-3d.js?v=20261201"></script>
-    <script src="assets/js/tilt.js?v=20261201"></script>
-    <script src="assets/js/pixel-hero.js?v=20261201"></script>
-    <script src="assets/js/scroll-fx.js?v=20261201"></script>
-    <script src="assets/js/script.js?v=20261012a"></script>
+    <script src="assets/js/home-redesign.js?v=2"></script>
   </body>
 </html>
