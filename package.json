@@ -1,24 +1,16 @@
 {
   "name": "portfolio-template",
   "version": "1.0.0",
-  "description": "A multilingual, markdown-driven personal portfolio website template.",
-  "main": "index.js",
+  "description": "Personal portfolio website of Maria Pereira — static, deploys to GitHub Pages as-is.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "python3 scripts/local_server.py 5500",
-    "build": "node scripts/generate-music-index.mjs && node scripts/generate-post-index.mjs",
-    "deploy": "npm run build && git push origin main"
+    "deploy": "git push origin main"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/portfolio-template.git"
+    "url": "git+https://github.com/M4r1aP/portfolio-template.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/your-username/portfolio-template/issues"
-  },
-  "homepage": "https://github.com/your-username/portfolio-template#readme"
+  "homepage": "https://m4r1ap.github.io/portfolio-template/"
 }

@@ -1,22 +1,22 @@
 {
-  "name": "Your Name",
-  "short_name": "Your Name",
-  "description": "Your Job Title at Your Company.",
-  "id": "https://example.com/",
-  "start_url": "/",
-  "scope": "/",
+  "name": "Maria Pereira — Computer Science Student",
+  "short_name": "Maria Pereira",
+  "description": "Portfolio of Maria Pereira, second-year MSci Computer Science student.",
+  "id": "https://m4r1ap.github.io/portfolio-template/",
+  "start_url": "/portfolio-template/",
+  "scope": "/portfolio-template/",
   "display": "standalone",
   "lang": "en-GB",
-  "background_color": "#f2f5fc",
+  "background_color": "#003459",
   "theme_color": "#003459",
   "icons": [
     {
-      "src": "/assets/images/apple-touch-icon.png",
+      "src": "/portfolio-template/assets/images/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/assets/images/favicon.png",
+      "src": "/portfolio-template/assets/images/favicon.png",
       "sizes": "595x582",
       "type": "image/png"
     }

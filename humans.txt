@@ -1,13 +1,12 @@
 /* TEAM */
-Name: Your Name
-Location: Your City, Your Country
-Site: https://example.com/
-Contact: hello@example.com
-GitHub: https://github.com/your-username
-LinkedIn: https://www.linkedin.com/in/your-username
+Name: Maria Pereira
+Location: London, UK
+Site: https://m4r1ap.github.io/portfolio-template/
+Contact: 16p.maria@gmail.com
+GitHub: https://github.com/M4r1aP
+LinkedIn: https://www.linkedin.com/in/maria-pereira-b46528319/
 
 /* SITE */
 Standards: HTML5, CSS3, JSON-LD, Schema.org Person
-Language: en-GB, fr, it, ja, zh
+Language: en-GB
 Doctype: HTML5
-Components: GitHub Pages
